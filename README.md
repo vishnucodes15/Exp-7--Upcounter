@@ -23,8 +23,7 @@ else if (en) count <= count + 1;  // increments, wraps 1111 -> 0000
 else count <= count;              // holds present value
 
 ## Design / RTL Program
-```
-/ gedit up_counter.v
+```verilog
 
 module up_counter (
     input  wire       clk,   // clock
@@ -44,8 +43,7 @@ endmodule
 ```
 
 ## Testbench Program
-```
-// gedit tb7.v
+```verilog
 
 module tb7;
   reg clk, rst, en;
